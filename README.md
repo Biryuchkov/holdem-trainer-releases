@@ -12,6 +12,7 @@
 - Игра по Wi-Fi: до 6 человек с разных телефонов в одной сети или через точку доступа.
 - Режим тренажёра: шанс на выигрыш на каждом этапе, совет с объяснением и разбор ваших решений.
 - Справочник: правила, комбинации, позиция, ауты.
+- Тесты по правилам и терминам с оценкой и задачи «Что бы вы сделали?».
 - Русский, английский и китайский языки, музыка и звуковые эффекты.
 - Работает без интернета. Игра идёт на условные фишки, реальные деньги не используются.
 
@@ -26,6 +27,7 @@ An Android app that teaches beginners to play no-limit Texas hold'em.
 - Wi-Fi game: up to 6 people on different phones in one network or over a hotspot.
 - Trainer mode: your winning chance at every stage, advice with an explanation and a review of your decisions.
 - A guide to the rules, hands, position and outs.
+- Graded tests on the rules and terms, and “What would you do?” tasks.
 - English, Russian and Chinese, music and sound effects.
 - Works offline. The game uses play chips, no real money is involved.
 
@@ -40,6 +42,7 @@ installation from this source. The Wi-Fi game needs the same version on all phon
 - Wi-Fi 联机：最多 6 人，使用各自的手机，通过同一网络或热点连接。
 - 教练模式：显示每个阶段的胜率，给出建议和理由，并点评你的决策。
 - 基础指南：规则、牌型、位置和补牌。
+- 规则与术语测试（带评分），以及“你会怎么做？”练习。
 - 支持中文、英文和俄文，带有音乐和音效。
 - 无需联网。游戏使用虚拟筹码，不涉及真实货币。
 
