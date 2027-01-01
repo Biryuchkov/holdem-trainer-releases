@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.6.0
+
+- Режим «Сначала подумай»: шанс и совет скрыты до вашего хода, в трудный момент есть кнопка «Подсказка». Отключается в меню.
+- Подробная статистика решений по этапам и действиям. Она начинается заново, история тестов сохраняется.
+- Учебная раздача для новичков, справка по комбинациям и словарь терминов прямо за столом.
+- Фишки перед игроками, анимация раздачи и банка, более крупные надписи, четырёхцветная колода.
+- Игра по Wi-Fi: звук и вибрация, когда наступает ваш ход.
+- “Think first” mode: the chance and the advice stay hidden until you act, with a “Hint” button for hard moments. Can be turned off in the menu.
+- Detailed statistics of decisions by stage and action. They start anew, the test history is kept.
+- A practice hand for newcomers, a reference of hands and a glossary right at the table.
+- Chips in front of the players, animated dealing and pot, larger texts, four-color suits.
+- Wi-Fi game: a sound and a vibration when it is your turn.
+- “先思考”模式：行动前隐藏胜率和建议，困难时可按“提示”。可在菜单中关闭。
+- 按阶段和行动分类的详细决策统计。统计将重新开始，测试历史会保留。
+- 面向新手的教学牌局，牌桌上可直接查看牌型和术语表。
+- 玩家面前显示筹码，发牌和底池动画，更大的文字，四色花色。
+- Wi-Fi 联机：轮到你时有声音和振动提醒。
+
 ## v1.5.0
 
 - Тесты по правилам и терминам: 89 вопросов, выбор темы и сложности, оценка от 1 до 5, разбор ошибок и режим обучения.
