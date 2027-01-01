@@ -1,6 +1,6 @@
 # Hold'em Trainer · Холдем-тренажёр · 德州扑克教练
 
-**[⬇ Download / Скачать / 下载](https://github.com/Biryuchkov/holdem-trainer-releases/releases/latest)** · [Changelog](CHANGELOG.md)
+**[⬇ Download / Скачать / 下载](https://github.com/Biryuchkov/holdem-trainer-releases/releases/latest)** · [Changelog](CHANGELOG.md) · [Privacy / Конфиденциальность / 隐私](PRIVACY.md)
 
 [Русский](#русский) · [English](#english) · [中文](#中文)
 
