@@ -62,7 +62,7 @@ A new version of this policy is published on this page with a new effective date
 
 ### 9. Contact
 
-Write to [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/issues). Messages there are public, so do not include personal data.
+Write to [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/issues). Messages there are public, so do not include personal data. Biryuchkov, the developer, is responsible for handling data and for answers.
 
 ## Русский
 
@@ -120,7 +120,7 @@ Write to [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/i
 
 ### 9. Связь
 
-Пишите в [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/issues). Сообщения там видны всем, поэтому не указывайте личные данные.
+Пишите в [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/issues). Сообщения там видны всем, поэтому не указывайте личные данные. За обработку данных и ответы на обращения отвечает разработчик Biryuchkov.
 
 ## 中文
 
@@ -178,4 +178,4 @@ Write to [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/i
 
 ### 9. 联系方式
 
-请通过 [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/issues) 联系。那里的消息是公开的，请勿包含个人数据。
+请通过 [GitHub Issues](https://github.com/Biryuchkov/holdem-trainer-releases/issues) 联系。那里的消息是公开的，请勿包含个人数据。数据处理和答复由开发者 Biryuchkov 负责。

@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.6.1
+
+- В беззвучном режиме, в режиме вибрации и в режиме «Не беспокоить» музыка и звуки не играют.
+- Политика конфиденциальности доступна внутри приложения, внизу главного меню.
+- Перед игрой по Wi-Fi приложение сообщает, что ваше имя увидят другие игроки.
+- Music and sounds are off when the phone is in the silent, vibration or “Do not disturb” mode.
+- The privacy policy is available in the app, at the bottom of the main menu.
+- Before a Wi-Fi game the app says that the other players will see your name.
+- 手机处于静音、振动或勿扰模式时，不播放音乐和音效。
+- 可在应用内查看隐私政策，位于主菜单底部。
+- Wi-Fi 联机前，应用会提示其他玩家将看到你的名字。
+- 修正了教学牌局中的按钮文字。
+
 ## v1.6.0
 
 - Режим «Сначала подумай»: шанс и совет скрыты до вашего хода, в трудный момент есть кнопка «Подсказка». Отключается в меню.
